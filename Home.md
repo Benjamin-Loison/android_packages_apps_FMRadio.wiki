@@ -1,3 +1,5 @@
+Note that I don't know (even in `Android.mk`) where I could modify compilation settings to avoid manually correcting these warnings.
+
 ```
 $ mmma packages/apps/FMRadio
 ============================================
